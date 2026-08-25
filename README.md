@@ -94,6 +94,8 @@ you build yourself (this project does not use a dedicated DAC IC).
   `DAC_DIVISOR` — check actual output swing on a scope before connecting to
   sensitive downstream equipment
 
+![dac](https://github.com/radiolab81/ESP32_AMTX/blob/main/www/dac_wiring_schematic.png)
+
 ## Firmware architecture
 
 ### Signal chain (per output sample, 4,000,000×/s)
