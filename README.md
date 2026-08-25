@@ -18,6 +18,8 @@ ESP32's I2S DMA engine, a resistor ladder, and a low-pass filter.
 - **Runtime frequency control** over UDP, no reflash needed to retune
 - Designed to be fed by `ffmpeg` for bandwidth-limited, real-time PCM streaming
 
+![main1](https://github.com/radiolab81/ESP32_AMTX/blob/main/www/system_architecture_dataflow.png)
+
 ## How it works
 
 ```
