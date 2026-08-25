@@ -1,0 +1,2 @@
+ffmpeg -re -i https://tuner.m1.fm/80er.mp3   -af "lowpass=f=4500,volume=0.8,acompressor=threshold=-10dB:ratio=4"   -f u8 -ar 25000 -ac 1 udp://192.168.1.143:1234
+ffmpeg -re -i https://tuner.m1.fm/90er.mp3   -af "lowpass=f=4500,volume=0.8,acompressor=threshold=-10dB:ratio=4"   -f u8 -ar 25000 -ac 1 udp://192.168.1.143:1235
